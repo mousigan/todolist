@@ -1,0 +1,84 @@
+body {
+  background-color: white;
+}
+
+header {
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.content-div {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.content-div input {
+  padding: 10px 15px;
+  font-size: 15px;
+  width: 250px;
+}
+
+.content-div button {
+  padding: 10px 20px;
+  border: none;
+  color: white;
+  background-color: black;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.content-div button:hover {
+  opacity: 0.85;
+}
+
+.content-list {
+  display: grid;
+  grid-template-columns: minmax(180px, 1fr) 120px 120px 90px 90px;
+  align-items: center;
+  gap: 15px;
+  max-width: 800px;
+  margin: 10px auto;
+}
+
+.content-list h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.completed,
+.incomplete {
+  color: white;
+  border: none;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+
+.completed {
+  background-color: rgb(54, 169, 54);
+}
+
+.incomplete {
+  background-color: rgb(171, 30, 30);
+}
+
+label{
+  font-size: large;
+  justify-content: center;
+  text-align: center;
+}
+
+.yetAdded{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;            
+  font-size: 24px;
+  font-weight: bold;
+  color: #555;
+}
